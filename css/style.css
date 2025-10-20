@@ -1,0 +1,76 @@
+   body{
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #090c10;
+      color: aliceblue;
+      
+    }
+    .title{
+        font-size: 30px;
+        font-weight: 700;
+        font-family:"Orbitron" , sans-serif;
+        color: #9fd2d9;
+        text-shadow: 0 0 15px #9fd2d9;
+        margin-top: 20px;
+
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      list-style: none;
+      padding: 0;
+    }
+
+    .products li {
+      border: 1px solid azure;
+      border-radius: 12px;
+      padding: 10px;
+      width: 250px;
+      cursor: pointer;
+      transition: 0.3s;
+      background-color:azure;
+      color: #0d1117;
+    }
+
+    .products li:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .products img {
+      width: 220px;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .products p {
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    #content {
+      margin-top: 20px;
+      font-size: 18px;
+    }
+
+    #showprice {
+     
+      background-color: black;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+      
+    }
+    button{
+        display: block;
+        margin: 2px auto;
+    }
+    
